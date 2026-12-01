@@ -71,7 +71,7 @@ PID    PROCESS                    STATUS                %BRAIN
 
 <div align="center">
 
-<a href="https://github.com/matteo-spolaor/The-Lighthouse"><img src="https://img.shields.io/badge/%3E_OPEN-The--Lighthouse-00ff41?style=for-the-badge&labelColor=000000&logo=c&logoColor=00ff41" alt="The-Lighthouse" /></a>
+<a href="https://github.com/matteo-spolaor/The-Lighthouse"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matteo-spolaor&repo=The-Lighthouse&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=b4ffc6&border_color=00ff41" /></a>
 
 </div>
 
@@ -85,7 +85,7 @@ PID    PROCESS                    STATUS                %BRAIN
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/matteo-spolaor/matteo-spolaor/output/activity.svg" width="100%" alt="activity" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=matteo-spolaor&bg_color=000000&color=b4ffc6&line=00ff41&point=ffffff&area=true&area_color=00ff41&title_color=00ff41&hide_border=false&border_color=00ff41&custom_title=%3E%20packets%20sent%20to%20github.com" width="100%" />
 
 <img src="https://raw.githubusercontent.com/matteo-spolaor/matteo-spolaor/output/github-snake-dark.svg" width="100%" alt="snake eating my contributions" />
 
