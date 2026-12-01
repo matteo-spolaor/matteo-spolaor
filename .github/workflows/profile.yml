@@ -1,28 +1,39 @@
-name: generate snake
+name: build profile
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # ogni 12 ore
-  workflow_dispatch:          # avvio manuale dalla tab Actions
+    - cron: "0 */6 * * *"     # ogni 6 ore
+  workflow_dispatch:            # avvio manuale dalla tab Actions
   push:
     branches: [main]
 
 permissions:
   contents: write
 
+concurrency:
+  group: build-profile
+  cancel-in-progress: true
+
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: generate snake svg
+      - uses: actions/checkout@v4
+
+      - name: generate stats / languages / activity cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/profile_cards.py "${{ github.repository_owner }}" dist
+
+      - name: generate snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00ff41&color_dots=#0d1117,#003b00,#006b1f,#00a82d,#00ff41
 
-      - name: push snake to the output branch
+      - name: publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
