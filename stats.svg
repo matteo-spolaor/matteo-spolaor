@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="240" viewBox="0 0 495 240" role="img" aria-label="root@matteo-spolaor :: /proc/stats">
+<defs>
+  <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1" fill="#000" fill-opacity=".3"/></pattern>
+  <linearGradient id="barg" x1="0" x2="1"><stop offset="0" stop-color="#003b00"/><stop offset="1" stop-color="#00ff41"/></linearGradient>
+  <linearGradient id="barv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#003b00"/><stop offset="1" stop-color="#00ff41"/></linearGradient>
+</defs>
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace; }
+  .t { fill: #00ff41; font-size: 14px; font-weight: 700; }
+  .k { fill: #b4ffc6; font-size: 13px; }
+  .d { fill: #4f8a5b; font-size: 13px; }
+  .v { fill: #00ff41; font-size: 13px; font-weight: 700; }
+  .fade { animation: fade .4s ease-out backwards; }
+  @keyframes fade { from { opacity: 0; } }
+  .grow { transform-box: fill-box; transform-origin: left; animation: grow 1.1s cubic-bezier(.2,.8,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleX(0); } }
+  .rise { transform-box: fill-box; transform-origin: bottom; animation: rise .9s cubic-bezier(.2,.8,.2,1) backwards; }
+  @keyframes rise { from { transform: scaleY(0); } }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .ring { stroke-dasharray: 377.0; stroke-dashoffset: 361.9; animation: ring 1.6s .4s cubic-bezier(.2,.8,.2,1) backwards; } @keyframes ring { from { stroke-dashoffset: 377.0; } } .spin { transform-origin: 398px 128px; animation: spin 8s linear infinite; } @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<rect x="1" y="1" width="493" height="238" rx="8" fill="#000" stroke="#00ff41" stroke-opacity=".8"/>
+<text class="t" x="20" y="30">root@matteo-spolaor :: /proc/stats</text>
+<rect class="cur" x="315.0" y="18" width="8" height="15" fill="#00ff41"/>
+<line x1="20" y1="42" x2="475" y2="42" stroke="#00ff41" stroke-opacity=".35" stroke-dasharray="4 4"/>
+<g class="fade" style="animation-delay:0.15s"><text x="20" y="70"><tspan class="d">&gt; </tspan><tspan class="k">contributions (1y)</tspan><tspan class="d"> ...... </tspan><tspan class="v">2</tspan></text></g><g class="fade" style="animation-delay:0.27s"><text x="20" y="92"><tspan class="d">&gt; </tspan><tspan class="k">commits (1y)</tspan><tspan class="d"> ............ </tspan><tspan class="v">0</tspan></text></g><g class="fade" style="animation-delay:0.39s"><text x="20" y="114"><tspan class="d">&gt; </tspan><tspan class="k">pull requests</tspan><tspan class="d"> ........... </tspan><tspan class="v">0</tspan></text></g><g class="fade" style="animation-delay:0.51s"><text x="20" y="136"><tspan class="d">&gt; </tspan><tspan class="k">issues</tspan><tspan class="d"> .................. </tspan><tspan class="v">0</tspan></text></g><g class="fade" style="animation-delay:0.63s"><text x="20" y="158"><tspan class="d">&gt; </tspan><tspan class="k">public repos</tspan><tspan class="d"> ............ </tspan><tspan class="v">1</tspan></text></g><g class="fade" style="animation-delay:0.75s"><text x="20" y="180"><tspan class="d">&gt; </tspan><tspan class="k">stars earned</tspan><tspan class="d"> ............ </tspan><tspan class="v">0</tspan></text></g><g class="fade" style="animation-delay:0.87s"><text x="20" y="202"><tspan class="d">&gt; </tspan><tspan class="k">followers</tspan><tspan class="d"> ............... </tspan><tspan class="v">0</tspan></text></g><circle cx="398" cy="128" r="70" fill="none" stroke="#00ff41" stroke-opacity=".35" stroke-dasharray="2 6" class="spin"/><circle cx="398" cy="128" r="60" fill="none" stroke="#062b0e" stroke-width="8"/><circle class="ring" cx="398" cy="128" r="60" fill="none" stroke="#00ff41" stroke-width="8" stroke-linecap="round" transform="rotate(-90 398 128)"/><text x="398" y="124" text-anchor="middle" class="d" font-size="11">CLEARANCE</text><text x="398" y="144" text-anchor="middle" class="v" font-size="10">SCRIPT KIDDIE</text>
+<rect x="1" y="1" width="493" height="238" rx="8" fill="url(#scan)"/>
+</svg>
